@@ -1,0 +1,17 @@
+RESTRO AI - GEMINI API SETUP
+
+1. Open Google AI Studio: https://aistudio.google.com/app/apikey
+2. Sign in and create an API key. Keep it private; do not paste it into chat or source code.
+3. Open the project's existing .env.local file in the project root.
+4. Add this on a new line, keeping your existing Supabase settings:
+   GEMINI_API_KEY=paste_your_key_here
+5. Save .env.local.
+6. Stop the running Next.js server with Ctrl+C, then start it again:
+   npm run dev
+7. Sign in as Admin, click Restro AI in the left sidebar, and send a test message.
+
+IMPORTANT:
+- Do not use NEXT_PUBLIC_ before GEMINI_API_KEY.
+- Never commit or share .env.local. The key is read only by the server API route.
+- The AI receives the current browser-saved restaurant records (orders, menu, reservations) for answering. This is not yet a shared Supabase database integration; localStorage records belong to the browser where they were entered.
+- Gemini usage, availability and any charges/limits are controlled by Google AI Studio and its current terms.

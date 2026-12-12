@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root{--background:#080d18;--foreground:#f8fafc;--primary:#fbbf24;--card:#111827;--muted:#94a3b8;--border:rgba(255,255,255,.1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#080d18;color:#f8fafc;font-family:Arial,Helvetica,sans-serif}
+button{cursor:pointer}
+::selection{background:#fbbf24;color:#111827}
+.rf-auth-bg{background:radial-gradient(ellipse at 15% 15%,rgba(245,158,11,.12),transparent 34%),radial-gradient(ellipse at 85% 85%,rgba(6,182,212,.09),transparent 36%),#080d18}
+
+/* Admin workspace visual system */
+#admin-workspace{background:linear-gradient(135deg,#f8fafc 0%,#f1f5f9 52%,#f8fafc 100%);color:#111827}
+#admin-workspace aside{background:linear-gradient(180deg,#101827 0%,#0b1220 100%);border-color:rgba(255,255,255,.08);color:#f8fafc;box-shadow:12px 0 40px rgba(15,23,42,.08)}
+#admin-workspace aside .border-b,#admin-workspace aside .border-t{border-color:rgba(255,255,255,.09)}
+#admin-workspace aside nav button{color:#9ca3af;transition:all .2s ease}
+#admin-workspace aside nav button:hover{background:rgba(255,255,255,.07);color:#fff}
+#admin-workspace aside nav button.bg-\[\#fff5d6\]{background:linear-gradient(90deg,#fbbf24,#fcd978);color:#111827;box-shadow:0 8px 22px rgba(251,191,36,.16)}
+#admin-workspace aside .bg-\[\#171717\]{background:linear-gradient(145deg,#202c3e,#111827);border:1px solid rgba(255,255,255,.08)}
+#admin-workspace main>header{border-color:#e2e8f0;background:rgba(255,255,255,.88);box-shadow:0 5px 24px rgba(15,23,42,.04)}
+#admin-workspace main>header input{border-color:#e2e8f0;background:#f8fafc;border-radius:12px;outline:none}
+#admin-workspace main>header input:focus{border-color:#fbbf24;box-shadow:0 0 0 3px rgba(251,191,36,.15)}
+#admin-workspace section.rounded-2xl,#admin-workspace .rounded-2xl.border{border-color:#e5eaf1;box-shadow:0 8px 28px rgba(15,23,42,.045)}
+#admin-workspace section.rounded-2xl{border-radius:22px}
+#admin-workspace .grid>div.rounded-2xl.border{transition:transform .2s ease,box-shadow .2s ease}
+#admin-workspace .grid>div.rounded-2xl.border:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(15,23,42,.08)}
+#admin-workspace table thead{background:#f8fafc}
+#admin-workspace table tbody tr:hover{background:#fffbeb}
+#admin-workspace button{transition:all .18s ease}
+#admin-workspace button:focus-visible{outline:3px solid rgba(245,158,11,.35);outline-offset:2px}
+@media(max-width:1023px){#admin-workspace aside{position:relative;display:flex;width:100%;height:auto;min-height:0}#admin-workspace main{margin-left:0}#admin-workspace aside nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:260px}}
